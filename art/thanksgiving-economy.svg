@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 1380" width="924" height="1380" font-family="'Comic Sans MS','Segoe Print',cursive">
+<rect width="924" height="1380" fill="#000"/>
+<text x="462" y="70" text-anchor="middle" font-size="44" fill="#ff9d2e">🦃 Happy Thanksgiving! 🦃</text>
+<g transform="translate(0,110)"><text x="110" y="145" font-size="40" fill="#f4efe6">ENTIRE GLOBAL ECONOMY</text>
+<path d="M112 190 Q112 140 320 140 L320 120 L320 140 Q528 140 528 190" transform="translate(0,20)" fill="none" stroke="#f4efe6" stroke-width="3"/>
+<g transform="translate(0,-350)" stroke="#f4efe6" stroke-width="3" stroke-linejoin="round">
+<!-- base -->
+<rect x="48" y="1500" width="562" height="42" fill="#8b5a2b"/>
+<rect x="85" y="1452" width="465" height="48" fill="#a0522d"/>
+<rect x="122" y="1425" width="142" height="27" fill="#c2691e"/>
+<ellipse cx="198" cy="1400" rx="54" ry="30" fill="#d98324"/>
+<rect x="133" y="1357" width="370" height="27" fill="#b5651d"/>
+<!-- the pillar -->
+<rect x="461" y="1384" width="19" height="64" fill="#ff3b30" stroke="#ffd60a" stroke-width="4"/>
+<rect x="108" y="1235" width="413" height="122" fill="#c2691e"/>
+<rect x="90" y="958" width="210" height="275" fill="#d98324"/>
+<rect x="315" y="1150" width="218" height="82" fill="#a0522d"/>
+<rect x="315" y="1062" width="230" height="86" fill="#e0a526"/>
+<rect x="100" y="920" width="172" height="38" fill="#b5651d"/>
+<rect x="369" y="925" width="50" height="132" fill="#c0392b"/>
+<rect x="443" y="880" width="58" height="177" fill="#e67e22"/>
+<rect x="518" y="1010" width="32" height="45" fill="#f1c40f"/>
+<rect x="515" y="960" width="35" height="38" fill="#c0392b"/>
+<rect x="525" y="940" width="14" height="20" fill="#e0a526"/>
+<rect x="322" y="985" width="28" height="60" fill="#d98324"/>
+<rect x="328" y="948" width="16" height="35" fill="#a0522d"/>
+<rect x="382" y="860" width="26" height="62" fill="#e0a526"/>
+<rect x="405" y="895" width="22" height="28" fill="#c0392b"/>
+<rect x="455" y="845" width="35" height="35" fill="#d98324"/>
+<!-- left top -->
+<rect x="113" y="868" width="35" height="50" fill="#e0a526"/>
+<rect x="172" y="880" width="25" height="35" fill="#c0392b"/>
+<rect x="213" y="865" width="60" height="52" rx="14" fill="#e67e22"/>
+<rect x="218" y="760" width="53" height="105" fill="#b5651d"/>
+<rect x="238" y="690" width="22" height="70" fill="#f1c40f"/>
+<rect x="240" y="645" width="35" height="32" fill="#c0392b"/>
+<rect x="215" y="705" width="25" height="12" fill="#a0522d"/>
+<rect x="110" y="835" width="55" height="14" fill="#d98324"/>
+<rect x="118" y="780" width="22" height="55" fill="#e0a526"/>
+<rect x="115" y="698" width="14" height="85" fill="#c0392b"/>
+<rect x="140" y="752" width="22" height="40" fill="#e67e22"/>
+<!-- right top -->
+<rect x="350" y="790" width="152" height="28" fill="#c2691e"/>
+<rect x="388" y="665" width="76" height="122" fill="#d98324"/>
+<rect x="405" y="640" width="52" height="25" fill="#e0a526"/>
+<rect x="410" y="605" width="14" height="35" fill="#c0392b"/>
+<rect x="428" y="610" width="14" height="30" fill="#f1c40f"/>
+<rect x="444" y="610" width="14" height="30" fill="#e67e22"/>
+<rect x="346" y="710" width="30" height="45" fill="#c0392b"/>
+<rect x="484" y="735" width="28" height="52" fill="#e0a526"/>
+<rect x="364" y="825" width="42" height="45" fill="#d98324"/>
+<!-- turkey feathers on top -->
+<g stroke-width="2">
+<ellipse cx="426" cy="560" rx="10" ry="26" fill="#ff3b30"/><ellipse cx="452" cy="552" rx="10" ry="30" fill="#ff9500"/>
+<ellipse cx="400" cy="558" rx="10" ry="28" fill="#ffd60a"/><ellipse cx="478" cy="562" rx="10" ry="26" fill="#a0522d"/>
+<ellipse cx="426" cy="600" rx="18" ry="16" fill="#8b4513"/><circle cx="440" cy="592" r="3" fill="#000"/>
+<path d="M444 598 l14 6 l-12 4z" fill="#ff9500"/><path d="M432 612 q4 14 8 0" fill="#ff3b30"/>
+</g>
+</g>
+<g transform="translate(0,90)">
+<text x="590" y="780" font-size="30" fill="#ffd60a">Jensen Huang's</text>
+<text x="590" y="820" font-size="30" fill="#ffd60a">overcooked GPU</text>
+<text x="590" y="858" font-size="22" fill="#ff9d2e">(still the only thing</text>
+<text x="590" y="886" font-size="22" fill="#ff9d2e">not stuffed)</text>
+<path d="M650 905 Q690 990 520 972" fill="none" stroke="#ffd60a" stroke-width="3"/>
+<path d="M538 958 L518 972 L542 982" fill="none" stroke="#ffd60a" stroke-width="3"/>
+</g></g><text x="462" y="1350" text-anchor="middle" font-size="26" fill="#f4efe6">Be thankful. Nothing here is load-bearing. 🥧</text>
+</svg>
